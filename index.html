@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="STYLE.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="logo">IMMOBIVOIRE<span>Design</span></div>
+      <nav>
+        <ul>
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Architecture moderne & élégante</h1>
+        <p>Nous concevons des espaces uniques et durables</p>
+        <a href="#portfolio" class="btn">Voir nos projets</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <h2>À propos de nous</h2>
+      <p>
+        Chez IMOBIVOIRE, nous croyons que chaque espace raconte une histoire.
+        Notre mission est de transformer vos idées en projets concrets et
+        durables, alliant esthétisme, innovation et fonctionnalité. Forts d’une
+        expérience solide et d’une passion pour l’architecture moderne, nous
+        accompagnons nos clients à chaque étape, avec sérieux, créativité et
+        engagement. Chez Immobivor, chaque projet est unique, chaque détail
+        compte, et chaque réalisation est pensée pour inspirer et durer.
+        Faites-nous confiance pour donner vie à vos ambitions et créer des
+        espaces où l’excellence rencontre l’élégance.
+      </p>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <h2>Nos services</h2>
+      <div class="service-box">
+        <div class="service">
+          <h3>Architecture</h3>
+          <p>Conception de bâtiments modernes et fonctionnels.</p>
+        </div>
+        <div class="service">
+          <h3>Design intérieur</h3>
+          <p>Aménagement d’espaces élégants et optimisés.</p>
+        </div>
+        <div class="service">
+          <h3>Urbanisme</h3>
+          <p>Études et projets urbains durables.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="portfolio" id="portfolio">
+      <h2>Nos projets</h2>
+      <div class="gallery">
+        <div class="project">Projet 1</div>
+        <div class="project">Projet 2</div>
+        <div class="project">Projet 3</div>
+        <div class="project">Projet 4</div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <h2>Contactez-nous</h2>
+      <form
+        action="https://formsubmit.co/duranekevine1@gmail.com"
+        method="POST"
+      >
+        <!-- Champs utilisateur -->
+        <input type="text" name="name" placeholder="Votre nom" required />
+        <input type="email" name="email" placeholder="Votre email" required />
+        <textarea
+          name="message"
+          placeholder="Votre message"
+          required
+        ></textarea>
+
+        <!-- Bouton envoyer -->
+        <button type="submit">Envoyer</button>
+
+        <!-- Message de confirmation -->
+        <p
+          class="form-success"
+          style="display: none; color: green; margin-top: 15px"
+        >
+          Merci ! Votre message a été envoyé avec succès.
+        </p>
+      </form>
+    </section>
+
+    <!-- Script pour afficher le message de succès -->
+    <script>
+      const form = document.querySelector(".contact form");
+      const success = document.querySelector(".form-success");
+
+      form.addEventListener("submit", function (e) {
+        setTimeout(() => {
+          success.style.display = "block";
+          form.reset(); // Vide le formulaire après envoi
+        }, 500);
+      });
+    </script>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 ArchDesign - Tous droits réservés</p>
+    </footer>
+  </body>
+</html>
